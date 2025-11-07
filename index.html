@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Q1. Flex row vs Flex column</h2>
+    <div class="ques1">
+      <!-- flex row arrange the item in a row
+        where as flex column arrange the items in the form of column -->
+      <div class="flexRow">
+        <div class="box">Card1</div>
+        <div class="box">Card2</div>
+        <div class="box">Card3</div>
+        <div class="box">Card4</div>
+      </div>
+      <div class="flexColumn">
+        <div class="box">Card1</div>
+        <div class="box">Card2</div>
+        <div class="box">Card3</div>
+        <div class="box">Card4</div>
+      </div>
+    </div>
+    <br /><br />
+    <hr />
+
+    <h2>Q2 Internal, Inline and External CSS</h2>
+    <h3>
+      in the inline css the elements are styles inside there own tag
+      <pre><p style="color: red;">this is an inline CSS</p></pre>
+      <br />
+      whereas in internal css the styling is done inside the style tag of html
+      file
+      <!-- <head>
+            <style>
+                p{
+                    color: blue;
+                }
+            </style>
+        </head> -->
+      <pre><p>this is an internal css</p> 
+    </pre>
+      while the external css is written in seperate css file
+      <p>an external file is created</p>
+    </h3>
+    <br><hr>
+
+
+    <h2>Q3 Justify content</h2>
+    <p style="font-size: 25px;">Justify content helps us to align items along with the main axis or we can say horizontally <br>
+    it contains six values <span style="font-weight: bold;">flex-start, flex-end, center, space-around, space-evenly, space-between</span></p>
+    <h3>here i have used space around property</h2>
+    <div class="justifyExam">
+        <div class="card">card 1</div>
+        <div class="card">card 2</div>
+    </div> <br> <hr>
+
+    <h2>Q4 Absolute and Relative Positioning</h2>
+    <p> <span style="font-weight: bold;">Position: relative</span><br>
+    it states the its position is related to itself whereas the <br><span style="font-weight: bold;">Position: absolute</span><br>
+    it states that its position is related to its parent div and its size and postion will be set according to the parent div</p>
+    <div class="parent_div">
+        parent div
+        <div class="child_div">
+            child div
+        </div>
+    </div><br><hr>
+
+    <h2>Q5 z-index</h2>
+    <p>z-index controls stacking over of elements the element with higher index no. will appear on top</p>
+    <div class="container">
+        <div class="z1">z-index 2</div>
+        <div class="z2">z-index 1</div>
+    </div><br><hr>
+
+    <h2>Q6 Padding and Margin</h2>
+    <p>padding helps to adjust the inner space of the element where as <br>
+        Margin is used to adjust outer space of an element
+    </p>
+    <div class="padding-margin">
+    Padding inside + Margin outside
+  </div>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+.ques1{
+    display: flex;
+}
+
+.flexRow{
+    display: flex;
+    flex-direction: row;
+    background-color: aquamarine;
+}
+
+.flexColumn{
+    display: flex;
+    flex-direction: column;
+    background-color: blueviolet;
+}
+
+.box{
+    background-color: aqua;
+    border: 2px solid red;
+    margin: 5px;
+    padding: 4px;
+    height: 20px;
+}
+
+.justifyExam{
+    width: 60%;
+    background-color: aquamarine;
+    border: 2px solid plum;
+    display: flex;
+    justify-content: space-around;
+}
+
+.justifyExam .card{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+.parent_div{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    position: relative;
+}
+
+.parent_div .child_div{
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+    background-color: aquamarine;
+    position: absolute;
+    left: 30px;
+    top: 20px;
+}
+
+.container{
+    width: 200px;
+    height: 150px;
+    border: 2px solid black;
+    position: relative;
+}
+
+.z1, .z2{
+    position: absolute;
+    border: 2px solid red;
+    width: 100px;
+    height: 100px;
+    text-align: center;
+}
+
+.z1{
+    background-color: brown;
+    z-index: 2;
+}
+
+.z2{
+    background-color: aquamarine;
+    left: 60px;
+}
+
+ .padding-margin {
+      background: lightgreen;
+      padding: 20px; /* inner space */
+      margin: 30px;  /* outer space */
+      border: 2px solid green;
+    }
